@@ -11,4 +11,4 @@ To convert an average stepper motor into a bipolar stepper motor, take off the b
 
 Next, go ahead and attach the motor to the stepper driver board, and assemble the circuit (schematics below). Make sure you test the circuit and motor by loading the Arduino/NodeMCU with simple code that turns the motor continuously, which is pretty common and can be found on many hobbyist websites. 
 
-![Schematics](https://imgur.com/CDCR1UU)
+![Schematics](https://github.com/gwpierson98/smartblinds/blob/master/schematics.png)
